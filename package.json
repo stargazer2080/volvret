@@ -1,0 +1,22 @@
+{
+  "name": "volvrit",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "Simple Express chatbot demo",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "jest": "^29.0.0",
+    "supertest": "^6.0.0"
+  }
+}
